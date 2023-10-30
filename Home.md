@@ -42,3 +42,47 @@ The graphic below has the entire wg12-stepdev loaded:
 This graphic below show the errors (10 in arm.exp and mim.exp - The schema '_**Entity**_' could not be found.express-p-11(linking-error) or A reference could not be resolved express-p-11(linking-error).). This happens when only one module folder is opened for analysis of the arm or mim exp file.
 ![image](https://github.com/usnistgov/easyexpress-public/assets/101432619/3c5a9c49-a7b2-4129-9931-04dd51da197f)
 
+## Other EXPRESS Development tools:
+* Express Engine
+* Eurostep EXPRESS Parser
+* JSDAI
+* Git
+* Saxon
+* Ant
+* python3
+* python3-pandas
+
+## EXPRESS Data Model Coding (ISO 10303-11):
+### Modules or Resource:
+### *.exp files
+### *.xml files
+### *.gif files
+
+## STEPS FOR A WEEKLY STEP OF BUILDS (Change Request Level Builds)
+    1. CR (**CHANGE REQUEST**) Build 
+        a. QS1 Checks                 
+        b. CR Build                   
+        c. QS2 Build                  
+    2. CF (**CONCATENATED FILE**) Check  
+        a. Run Build arm concatenated file     (Express Engine)
+        b. Run Build arm concatenated file     (Eurostep Express Parser)
+        c. Run Build mim concatenated file     (Express Engine)
+        d. Run Build mim concatenated file     (Eurostep Express Parser)
+    3. LF (**LONG FORM**) Build
+        a. Run Build arm long form             (Express Engine)         
+        b. Run Build arm long form             (Eurostep Express Parser)
+        c. Run Build mim long form             (Express Engine)         
+        d. Run Build mim long form             (Eurostep Express Parser)
+    4. Weekly CR Build Quality Reporting Issues Management for Weekly Builds       
+        a) Commit build_log.txt to BitBucket                          
+        b) Create Build Report folder                          
+        c) Move some or all include items placed in:                                
+            1. Copy the files from the folder (part1000\CR_PMI_5)                   
+            2. Copy the files from the folder (part1000\CR_PMI_5)                   
+            3.  Move and zip the following folder part1000\CR_PMI_5\QS1_CR_PMI_5\   
+            4. Move and zip the following folder isopub\CR_PMI_5\result_CR_Scripts  
+            5. Move STEPDEV_HOME\publication\isopub\CR_PMI_5\CR_PMI_5_20230914.zip  
+            6. Move Concatenated error logs ap242_managed_model_based_3d_engineering
+            7. Move Long Form error logs ap242_managed_model_based_3d_engineering   
+        d) Open Jira to active issue                         
+        e) Add comment for Report                          
