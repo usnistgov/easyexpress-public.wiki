@@ -30,6 +30,11 @@ In this introduction, we will delve deeper into the features and capabilities of
 The easyEXPRESS is currently in early stages and under active development. Expect bugs and missing features that we encourage you to document and report! The easyEXPRESS is a Visual Studio Code extension that aims at providing advanced editing capabilities to EXPRESS developers and help them efficiently write valid EXPRESS information models.
 
 ## Advanced editing capabilities in development include:
+* Repository level resolving of entities (*.exp files).  
+![image](https://github.com/usnistgov/easyexpress-public/assets/101432619/3fc4cf18-b0e0-42d9-87c1-74847bd016e5)
+![image](https://github.com/usnistgov/easyexpress-public/assets/101432619/420d8cda-bff7-4373-8061-f63777c1e199)
+
+
 * Syntax highlighting and validation (_Need list of features_) 
 * Intellisense: write code faster with auto-completion (_Need list of features_)
 * Code navigation: navigate your code with features such as Go to Definition (_Need list of features_)
