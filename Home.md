@@ -48,9 +48,8 @@ easyEXPRESS was made public in October 2024 and is in its early stages and under
    ![image](https://github.com/usnistgov/easyexpress-public/assets/101432619/3fc4cf18-b0e0-42d9-87c1-74847bd016e5)
    ![image](https://github.com/usnistgov/easyexpress-public/assets/101432619/420d8cda-bff7-4373-8061-f63777c1e199)
 
-**Syntax highlighting and validation** (_Need list of features_)
-  * Snippets based on the syntax of the lexical elements and grammar found in Annex A of [ISO 10303-11](https://www.iso.org/standard/38047.html) assist in efficient authoring by presenting only valid options based on rules for valid content.
-  * Automatic bracket matching
+**Syntax highlighting styling** (_Need list of features_)
+
   * Indentation of nested regions
   * Coloring of items
     * Blue: Type
@@ -58,19 +57,35 @@ easyEXPRESS was made public in October 2024 and is in its early stages and under
     * White: Properties of entities
     * Purple: Function
 
-* Intellisense: write code faster with auto-completion (_Need list of features_)
-* Code navigation: navigate your code with features such as Go to Definition (_Need list of features_)
-* Code refactoring: refactor your code with features such as Rename Symbol (_Need list of features_)
-  * First, in the SUBTYPE OF constraint, once your cursor is in the "Surface" word, you can either press F12 or do ctrl+click to navigate to the ENTITY definition itself using the code navigation feature: [Code Navigation in Visual Studio Code](https://code.visualstudio.com/Docs/editor/editingevolved#_go-to-definition)
-  * Then, place your cursor in the "Surface" word in the ENTITY definition, and press F2 to rename the entity in the definition and all references using the code rename feature: [Refactoring source code in Visual Studio Code](https://code.visualstudio.com/docs/editor/refactoring#_rename-symbol)
-  * This will only change the reference ENTITY in the *.exp files of the active repository. To make changes to the *.xml file where this ENTITY is also referenced, additional steps for finding and replacing are in order.
+**Content authoring**
+  * Intellisense: write code faster with auto-completion.
+    * Snippets based on the syntax of the lexical elements and grammar found in Annex A of [ISO 10303-11](https://www.iso.org/standard/38047.html) assist in efficient authoring by presenting only valid options based on rules for valid content.
+    * The list of items with autocompletion is based on the hierarchy of the item being defined.
+  * Automatic bracket matching
+
+**Code navigation**
+  * Go to Definition (Ctrl + click)
+  * Regions of code can be collapsed using the folding functionality.
+  * Document outline can be viewed in the explorer pane and can be sorted based on type, name, category, and position in the file. Categories of elements can be collapsed using the downward-pointing carrot icon.
+  * Quickly navigate to references in any file loaded in the active workspace, including inherited attributes from supertypes, by clicking `Ctrl + ?` when an entity is selected.
+
+**Code refactoring**
+  * Refactor your code with features such as Rename Symbol
+    * First, in the SUBTYPE OF constraint, once your cursor is in the "Surface" word, either press F12 or do ctrl + click to navigate to the ENTITY definition itself using the code navigation feature: [Code Navigation in Visual Studio Code](https://code.visualstudio.com/Docs/editor/editingevolved#_go-to-definition)
+    * Then, place your cursor in the "Surface" word in the ENTITY definition, and press F2 to rename the entity in the definition and all references using the code rename feature: [Refactoring source code in Visual Studio Code](https://code.visualstudio.com/docs/editor/refactoring#_rename-symbol)
+    * This will only change the reference ENTITY in the *.exp files of the active repository. To make changes to the *.xml file where this ENTITY is also referenced, additional steps for finding and replacing are in order.
 
 * Code snippets: write code faster with shortcuts to commonly used code patterns (_Need list of features_)
-* Future capability enhancements: (_Need list of features_)
+
+##Future capability and enhancements under consideration
+* Language support for ISO 10303-11 to use easyEXPRESS with additional editors.
+* Compiler for ISO 10303-11.
+* API to ISO 10303-21.
+* Generation of EXPRESS-G diagrams.
 
 The graphic below has the entire wg12-stepdev loaded:
 ![image](https://github.com/usnistgov/easyexpress-public/assets/101432619/286f1daa-c9d9-4d98-bb0a-e5f19aaab18f)
-This graphic below shows the errors (10 in arm.exp and mim.exp - The schema '_**Entity**_' could not be found.express-p-11(linking-error) or A reference could not be resolved express-p-11(linking-error).). This happens when only one module folder is opened for analysis of the arm or mim exp file.
+This graphic below shows the errors (9 in arm.exp and 9 in mim.exp) in the schema `'_**Entity**_' could not be found. express-p-11 (linking-error)` or `A reference could not be resolved express-p-11(linking-error)`. This happens when only one module folder is opened for analysis of the arm or mim exp file.
 ![image](https://github.com/usnistgov/easyexpress-public/assets/101432619/3c5a9c49-a7b2-4129-9931-04dd51da197f)
 
 ## Other EXPRESS Development tools:
