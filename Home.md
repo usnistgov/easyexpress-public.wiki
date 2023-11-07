@@ -44,12 +44,20 @@ In this introduction, we will delve deeper into the features and capabilities of
 easyEXPRESS was made public in October 2024 and is in its early stages and under active development. Expect bugs and missing features that we encourage you to document and report! easyEXPRESS is a Visual Studio Code extension that aims at providing advanced editing capabilities to EXPRESS developers and help them efficiently write valid EXPRESS information models.
 
 ## Advanced editing capabilities in development include:
-* Repository level resolving of entities (*.exp files).  
-![image](https://github.com/usnistgov/easyexpress-public/assets/101432619/3fc4cf18-b0e0-42d9-87c1-74847bd016e5)
-![image](https://github.com/usnistgov/easyexpress-public/assets/101432619/420d8cda-bff7-4373-8061-f63777c1e199)
+**Repository level resolving of entities (*.exp files)**  
+   ![image](https://github.com/usnistgov/easyexpress-public/assets/101432619/3fc4cf18-b0e0-42d9-87c1-74847bd016e5)
+   ![image](https://github.com/usnistgov/easyexpress-public/assets/101432619/420d8cda-bff7-4373-8061-f63777c1e199)
 
+**Syntax highlighting and validation** (_Need list of features_)
+  * Snippets based on the syntax of the lexical elements and grammar found in Annex A of [ISO 10303-11](https://www.iso.org/standard/38047.html) assist in efficient authoring by presenting only valid options based on rules for valid content.
+  * Automatic bracket matching
+  * Indentation of nested regions
+  * Coloring of items
+    * Blue: Type
+    * Orange: ENTITY
+    * White: Properties of entities
+    * Purple: Function
 
-* Syntax highlighting and validation (_Need list of features_) 
 * Intellisense: write code faster with auto-completion (_Need list of features_)
 * Code navigation: navigate your code with features such as Go to Definition (_Need list of features_)
 * Code refactoring: refactor your code with features such as Rename Symbol (_Need list of features_)
